@@ -77,44 +77,6 @@ I currently work at **Liberate** as an **AI Agent Engineer** ([professional achi
 
 My ideal role involves applying math to develop models or algorithms, analyze data patterns, understand model interpretability, build LLMs, and code data pipelines.<br>Additionally, I am passionate about deriving impactful business insights through data analysis and making AI models safe, reliable, and transparent.    
 
-<div class="right-align">
-  <div class="badge-base LI-profile-badge" 
-       data-locale="en_US" 
-       data-size="small" 
-       data-theme="light" 
-       data-type="VERTICAL" 
-       data-vanity="sudarshana-rao" 
-       data-version="v1">
-    <a class="badge-base__link LI-simple-link" 
-       href="https://www.linkedin.com/in/sudarshana-rao?trk=profile-badge"></a>
-  </div>
-</div>
-
-<style>
-  .right-align {
-    position: absolute;
-    top: 100px;
-    right: 5px;
-  }
-  @media screen and (max-width: 600px) {
-    .right-align {
-      position: static;
-      margin-top: 20px;
-      text-align: center;
-    }
-  }
-    body {
-    padding-right: 100px; /* Adds space to prevent overlap */
-  }
-  @media screen and (max-width: 600px) {
-    body {
-      padding-right: 0; /* Removes padding on smaller screens */
-    }
-  }
-</style>
-
-<script type="text/javascript" src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
-
 <div class="separator">
   <div class="shape-separator">
     <div class="shape">🛆</div>
