@@ -67,7 +67,7 @@ tags:
 
 * Optimized frontend performance and UX with TanStack Query, React Hook Form, and Zod validation, improving data consistency and client-side responsiveness by **40%**.
 
-* Engineered secure backend workflows with Row Level Security (RLS), serverless Deno edge functions, and API integrations for geocoding and content moderation—implementing best practices for data privacy, authentication, and multi-tenant access control, aligning with **Azure DevOps principles**.
+* Engineered secure backend workflows with Row Level Security (RLS), serverless Deno edge functions, and API integrations for geocoding and content moderation—implementing best practices for data privacy, authentication, and multi-tenant access control.
 
 <div class="flexcontainer">
   <div>
