@@ -343,7 +343,7 @@ Work Experience
     }
 </script>
  
-### AI Implementations Specialist, Forward Deployed Engineer at Eltropy, Santa Clara [December 2024-March 2026]
+### AI Implementations Specialist (Forward Deployed Engineer) at Eltropy, Santa Clara [December 2024-March 2026]
 * **Personally selected** by the **CEO** for the Center of Excellence, recognizing flawless AI implementations and advanced expertise in delivering consultative onboarding and complex AI integrations across **35+** customer deployments, maintaining a **4.7/5** customer satisfaction score.
 * Delivered tailored Videate-powered customer training that increased adoption by **20%**, and spearheaded internal AI enablement by training the organization and building Ask Eltropy, the internal AI chatbot.
 * Managing **SaaS** customer implementation projects using **Jira**, **Confluence**, integrating **Voiceflow**, **AWS** (**S3** & **QuickSight**), **Pinecone**, and **Azure** for secure data storage and **RAG**-based **AI** (**GPT**) **agentic workflows**, ensuring **95%** on-time delivery.
